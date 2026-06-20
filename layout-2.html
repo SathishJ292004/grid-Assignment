@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Layout 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:2fr 2fr 1fr;
+    grid-template-rows:100px 300px 100px;
+    gap:10px;
+    height:100vh;
+}
+
+header{
+    grid-column:1/3;
+    background:blue;
+}
+
+aside{
+    background:orange;
+}
+
+article{
+    grid-column:1/4;
+    background:green;
+}
+
+footer{
+    grid-column:1/4;
+    background:gray;
+}
+
+header,aside,article,footer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:22px;
+}
+</style>
+<body>
+
+<div class="container">
+    <header>Header</header>
+    <aside>Ads</aside>
+    <article>Article</article>
+    <footer>Footer</footer>
+</div>
+
+</body>
+</html>

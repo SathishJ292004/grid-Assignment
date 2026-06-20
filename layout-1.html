@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Layout 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 2fr 1fr;
+    grid-template-rows:100px 250px 100px;
+    gap:10px;
+    height:100vh;
+}
+
+nav{
+    grid-row:1/4;
+    background:orange;
+}
+
+header{
+    grid-column:2/4;
+    background:skyblue;
+}
+
+article{
+    background:lightgreen;
+}
+
+.box{
+    background:pink;
+}
+
+footer{
+    grid-column:2/4;
+    background:gray;
+}
+
+nav,header,article,.box,footer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    color:white;
+}
+</style>
+<body>
+<div class="container">
+    <nav>Navigation</nav>
+    <header>Header</header>
+    <article>Article</article>
+    <div class="box">Sidebar</div>
+    <footer>Footer</footer>
+</div>
+</body>
+</html>
